@@ -1,0 +1,37 @@
+data,produto,preco,categoria,cidade,quantidade
+2024-11-01,Smartphone XYZ,1999.90,Eletrônicos,São Paulo,2
+2024-11-01,Fone Bluetooth,149.90,Eletrônicos,Rio de Janeiro,3
+2024-11-01,Camiseta Básica,49.90,Vestuário,Belo Horizonte,5
+2024-11-02,Notebook Ultra,3499.90,Eletrônicos,São Paulo,1
+2024-11-02,Tênis Esportivo,199.90,Esportes,Curitiba,2
+2024-11-02,Livro Python,89.90,Livros,Porto Alegre,4
+2024-11-03,Smart TV 50,2499.90,Eletrônicos,São Paulo,1
+2024-11-03,Mochila Executiva,159.90,Acessórios,Brasília,3
+2024-11-03,Cafeteira Expresso,399.90,Casa,Salvador,2
+2024-11-04,Tablet Android,899.90,Eletrônicos,São Paulo,3
+2024-11-04,Bermuda Jeans,79.90,Vestuário,Recife,6
+2024-11-04,Relógio Smart,299.90,Acessórios,Fortaleza,2
+2024-11-05,Monitor 27,1299.90,Eletrônicos,São Paulo,2
+2024-11-05,Mesa Digital,499.90,Eletrônicos,Rio de Janeiro,1
+2024-11-05,Cadeira Gamer,1299.90,Eletrônicos,Belo Horizonte,2
+2024-11-06,Teclado Mecânico,299.90,Eletrônicos,Curitiba,4
+2024-11-06,Mouse Gamer,149.90,Eletrônicos,Porto Alegre,5
+2024-11-06,Headset Gamer,199.90,Eletrônicos,São Paulo,3
+2024-11-07,Jaqueta Couro,399.90,Vestuário,Brasília,2
+2024-11-07,Tênis Corrida,249.90,Esportes,Salvador,3
+2024-11-07,Fone Ouvido,89.90,Eletrônicos,Recife,8
+2024-11-08,Geladeira Frost,3499.90,Casa,Fortaleza,1
+2024-11-08,Microondas,499.90,Casa,São Paulo,2
+2024-11-08,Aspirador Robô,899.90,Casa,Rio de Janeiro,1
+2024-11-09,Ventilador,149.90,Casa,Belo Horizonte,4
+2024-11-09,Liquidificador,199.90,Casa,Curitiba,3
+2024-11-09,Sanduicheira,89.90,Casa,Porto Alegre,5
+2024-11-10,Bicicleta Aro 29,1899.90,Esportes,São Paulo,1
+2024-11-10,Patins Inline,299.90,Esportes,Brasília,2
+2024-11-10,Bola Futebol,79.90,Esportes,Salvador,6
+2024-11-11,Curso Data Science,497.90,Livros,Recife,1
+2024-11-11,Kindle Paperwhite,449.90,Eletrônicos,Fortaleza,2
+2024-11-11,Caixa Som JBL,399.90,Eletrônicos,São Paulo,4
+2024-11-12,Óculos VR,299.90,Eletrônicos,Rio de Janeiro,1
+2024-11-12,Drone Iniciante,1499.90,Eletrônicos,Belo Horizonte,1
+2024-11-12,Power
